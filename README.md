@@ -75,6 +75,3 @@
 > “Transformando código em solução, e sonhos em realidade 🚀”
 
 
-
-
-esse é meu readme desde 2023, bora atualizar ele e deixar top dmsssss
