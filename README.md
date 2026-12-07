@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;color=0:0D1117,100:253F69&amp;height=195&amp;section=header&amp;text=V%C3%ADtor%20Gomes&amp;fontColor=E6EDF3&amp;fontSize=51&amp;fontAlignY=42&amp;desc=Front-end%20%7C%20Bras%C3%ADlia%2C%20DF&amp;descAlignY=68&amp;descSize=17" alt="Vítor Gomes de Alcântara — Desenvolvedor Front-end em Brasília, DF" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&amp;color=0:0D1117,100:253F69&amp;height=195&amp;section=header&amp;text=V%C3%ADtor%20Gomes&amp;fontColor=E6EDF3&amp;fontSize=51&amp;fontAlignY=42&amp;desc=Desenvolvedor%20de%20Software%20%7C%20Bras%C3%ADlia%2C%20DF&amp;descAlignY=68&amp;descSize=17" alt="Vítor Gomes de Alcântara — Desenvolvedor de Software em Brasília, DF" />
 </p>
 
 <p align="center">
@@ -8,13 +8,26 @@
 </p>
 
 <p align="center">
-  Desenvolvo páginas, mapas e painéis para o portal do MDS.<br />
-  Fora do trabalho, crio ferramentas para o meu próprio setup.
-</p>
-
-<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,git&amp;theme=dark" width="350" alt="HTML, CSS, JavaScript, TypeScript, React, Node.js e Git" />
 </p>
+
+## 👋 Sobre mim
+
+Sou o Vítor, desenvolvedor de software de Brasília, formado em **Análise e Desenvolvimento de Sistemas** e pós-graduado em **Engenharia de Software**.
+
+Gosto de criar softwares que eu mesmo usaria. O SYNC começou porque eu queria retomar minhas tarefas ao trocar de computador. Já o RastreiaWeb surgiu da vontade de automatizar checagens que eu fazia manualmente em sites.
+
+No MDS, minha atuação é focada em **front-end web**. Trabalho com HTML, CSS e JavaScript no Plone, desenvolvendo interfaces, mapas e painéis para o portal.
+
+## 🛠️ O que estou construindo
+
+### 🖥️ SYNC
+
+Aplicativo desktop para acompanhar meus computadores em um só painel. Estou evoluindo o histórico de atividade para conseguir consultar o que eu estava fazendo e retomar uma tarefa quando troco de máquina.
+
+### 🔎 [RastreiaWeb](https://github.com/vitorBud/RastreiaWeb)
+
+Ferramenta de auditoria web em desenvolvimento. A proposta é reunir em uma análise problemas como links quebrados, imagens que falham e dificuldades de responsividade e acessibilidade. É um dos projetos em que venho aprofundando React e TypeScript.
 
 ## 📊 GitHub em números
 
@@ -27,21 +40,15 @@
   <img width="58%" src="https://streak-stats.demolab.com/?user=vitorBud&amp;theme=tokyonight&amp;locale=pt_BR" alt="Total de contribuições, sequência atual e maior sequência no GitHub" />
 </p>
 
-## 🌐 No ar no portal do MDS
+<details>
+  <summary>Algumas entregas de front-end no gov.br</summary>
 
-Trabalhos que desenvolvi na equipe do Portal, com publicação pelo Plone no gov.br.
+- [Bolsa Família](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/bolsa-familia/)
+- [Bolsa em Números](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/paginas/bolsa-em-numeros)
+- [Painel de indicadores do El Niño](https://www.gov.br/mds/pt-br/acoes-e-programas/calamidades-publicas-e-emergencias/el-nino/indicadores/indicadores/)
+- [Mapa interativo do Alimenta Cidades](https://www.gov.br/mds/pt-br/acoes-e-programas/promocao-da-alimentacao-adequada-e-saudavel/alimenta-cidades/municipios-participantes/municipios-participantes)
 
-| Entrega | Minha contribuição |
-| :--- | :--- |
-| 🟡 [Bolsa Família](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/bolsa-familia/) | Desenvolvi componentes da página do programa, incluindo a linha do tempo e os carrosséis. |
-| 📍 [Bolsa em Números](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/paginas/bolsa-em-numeros) | Implementei a consulta com mapa interativo e seleção por estado, ano e mês. |
-| 🌦️ [Painel de indicadores do El Niño](https://www.gov.br/mds/pt-br/acoes-e-programas/calamidades-publicas-e-emergencias/el-nino/indicadores/indicadores/) | Desenvolvi a interface para consultar os indicadores de proteção social da SNAS. |
-| 🗺️ [Alimenta Cidades](https://www.gov.br/mds/pt-br/acoes-e-programas/promocao-da-alimentacao-adequada-e-saudavel/alimenta-cidades/municipios-participantes/municipios-participantes) | Criei um mapa em SVG com seleção por região e filtro de municípios participantes. |
-
-## 🛠️ Projetos pessoais
-
-- **SYNC** — aplicativo desktop para acompanhar meus computadores em um só lugar. Estou trabalhando num histórico de atividade para ajudar a retomar uma tarefa quando troco de máquina.
-- **[RastreiaWeb](https://github.com/vitorBud/RastreiaWeb)** — ferramenta de auditoria web em desenvolvimento, inspirada em problemas que encontro na manutenção de portais, como links quebrados e imagens que falham.
+</details>
 
 ## 🕹️ Pac-Man
 
