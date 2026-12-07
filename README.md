@@ -15,7 +15,7 @@
 
 Sou o Vítor, desenvolvedor de software de Brasília, formado em **Análise e Desenvolvimento de Sistemas** e pós-graduado em **Engenharia de Software**.
 
-Gosto de criar softwares que eu mesmo usaria. O SYNC começou porque eu queria retomar minhas tarefas ao trocar de computador. Já o RastreiaWeb surgiu da vontade de automatizar checagens que eu fazia manualmente em sites.
+Crio aplicativos e sites, da ideia à implementação. No desenvolvimento web, gosto de trabalhar com interfaces responsivas, mapas interativos e painéis que facilitam a consulta a dados. Nos meus projetos pessoais, desenvolvo aplicativos desktop e ferramentas de automação para resolver problemas do dia a dia.
 
 No MDS, minha atuação é focada em **front-end web**. Trabalho com HTML, CSS e JavaScript no Plone, desenvolvendo interfaces, mapas e painéis para o portal.
 
