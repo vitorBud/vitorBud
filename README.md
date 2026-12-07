@@ -21,7 +21,7 @@ No MDS, minha atuação é focada em **front-end web**. Trabalho com HTML, CSS e
 
 ## 🛠️ O que estou construindo
 
-### 🖥️ SYNC
+### 🖥️  [SYNC](https://github.com/vitorBud/sync-system)
 
 Aplicativo desktop para acompanhar meus computadores em um só painel. Estou evoluindo o histórico de atividade para conseguir consultar o que eu estava fazendo e retomar uma tarefa quando troco de máquina.
 
